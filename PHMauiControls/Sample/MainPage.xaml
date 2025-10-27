@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:controls="clr-namespace:PHMauiControls.Controls;assembly=PHMauiControls"
+             x:Class="Sample.MainPage">
+    <Grid  RowDefinitions="Auto,Auto">
+        <!--<Label Text="This is a very long text that needs to be truncated and expanded. It contains multiple lines of information that are not visible initially. Clicking 'More' will reveal the full content, and 'Less' will hide it again."
+                     Grid.Row="0"
+                     Margin="0,10"
+                     LineBreakMode="TailTruncation"
+                     FontSize="12"
+                     MaxLines="2"/>-->
+        <controls:ExpandableLabel ExpandButtonText="Read More"
+                                  Grid.Row="1"
+                                  CollapseButtonText="Read less"
+                                  Margin="8"
+                                  FontSize="14"
+                                  HorizontalOptions="Start"
+                                  HorizontalTextAlignment="Start"
+                                  FontWeight="FontWeight300"
+                                  FontAttributes="None"
+                                  FontFamily="OpenSansRegular"
+                                  TextDecorations="None"
+                                  TextColor="Green"
+                                  ExpandCollapseButtonColor="Red"
+                                  MaxLines="2"
+                                  Text="This is a very long text that needs to be truncated and expanded. It contains multiple lines of information that are not visible initially. Clicking 'More' will reveal the full content, and 'Less' will hide it again."/>
+
+    </Grid>
+</ContentPage>
