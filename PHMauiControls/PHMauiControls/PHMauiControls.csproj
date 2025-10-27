@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
     <PropertyGroup>
-        <TargetFrameworks>net9.0-android;net9.0-ios;net9.0-maccatalyst</TargetFrameworks>
+        <TargetFrameworks>net9.0-android;net9.0-ios</TargetFrameworks>
 
         <!-- Uncomment to also build the tizen app. You will need to install tizen by following this: https://github.com/Samsung/Tizen.NET -->
         <!-- <TargetFrameworks>$(TargetFrameworks);net9.0-tizen</TargetFrameworks> -->
@@ -23,6 +23,9 @@
         <PackageProjectUrl>https://github.com/PHMauiControls/Controls.git</PackageProjectUrl>
         <PackageReadmeFile>README.md</PackageReadmeFile>
         <RepositoryUrl>https://github.com/PHMauiControls/Controls.git</RepositoryUrl>
+        
+        <PackageRequireLicenseAcceptance>False</PackageRequireLicenseAcceptance>
+        
         <PackageLicenseFile>LICENSE</PackageLicenseFile>
 </PropertyGroup>
 
@@ -34,6 +37,17 @@
         <Folder Include="Platforms\MacCatalyst\" />
         <Folder Include="Platforms\Tizen\" />
         <Folder Include="Platforms\Windows\" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <None Include="..\..\LICENSE">
+        <Pack>True</Pack>
+        <PackagePath>\</PackagePath>
+      </None>
+      <None Include="..\..\README.md">
+        <Pack>True</Pack>
+        <PackagePath>\</PackagePath>
+      </None>
     </ItemGroup>
 
     <ItemGroup>
